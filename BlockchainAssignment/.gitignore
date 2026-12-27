@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+chain.json
+chain.tmp
+chain_backup.json
+.venv/
+.vscode/
+
+# [AI] Assignment 2 private local data — added by ChatGPT/Codex
+chain_pos.json
+chain_pos.tmp
+wallets/
+wallet*.json
+*.wallet.json
+
+# [AI] Educational reference runtime data
+learning_chain.json
+learning_chain.tmp
